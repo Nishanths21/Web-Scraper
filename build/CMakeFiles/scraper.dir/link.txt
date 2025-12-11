@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\scraper.dir/objects.a
+C:\Users\nisha\Downloads\MYSY2\ucrt64\bin\ar.exe qc CMakeFiles\scraper.dir/objects.a @CMakeFiles\scraper.dir\objects1.rsp
+C:\Users\nisha\Downloads\MYSY2\ucrt64\bin\c++.exe -g -Wl,--whole-archive CMakeFiles\scraper.dir/objects.a -Wl,--no-whole-archive -o scraper.exe -Wl,--out-implib,libscraper.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\scraper.dir\linkLibs.rsp

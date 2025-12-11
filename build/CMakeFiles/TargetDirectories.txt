@@ -1,0 +1,3 @@
+C:/dev/scrap/build/CMakeFiles/scraper.dir
+C:/dev/scrap/build/CMakeFiles/edit_cache.dir
+C:/dev/scrap/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/dev/scrap/build",
+  "command": "C:\\Users\\nisha\\Downloads\\MYSY2\\ucrt64\\bin\\c++.exe   -g -std=gnu++17 -o CMakeFiles\\scraper.dir\\main.cpp.obj -c C:\\dev\\scrap\\main.cpp",
+  "file": "C:/dev/scrap/main.cpp",
+  "output": "CMakeFiles/scraper.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/dev/scrap/build",
+  "command": "C:\\Users\\nisha\\Downloads\\MYSY2\\ucrt64\\bin\\c++.exe   -g -std=gnu++17 -o CMakeFiles\\scraper.dir\\cdp_client.cpp.obj -c C:\\dev\\scrap\\cdp_client.cpp",
+  "file": "C:/dev/scrap/cdp_client.cpp",
+  "output": "CMakeFiles/scraper.dir/cdp_client.cpp.obj"
+}
+]

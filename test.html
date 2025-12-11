@@ -1,0 +1,39 @@
+<html>
+<head><title>PDF Download Examples</title></head>
+<body style="font-family: Arial; margin: 20px;">
+<h1>📄 PDF Download Examples</h1>
+
+<h2>W3C Test Documents:</h2>
+<ul>
+    <li><a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">W3C Dummy PDF (Test Document)</a></li>
+</ul>
+
+<h2>How to use the PDF Scraper:</h2>
+<pre>
+Basic Usage:
+  scraper.exe &lt;URL_or_FilePath&gt;
+
+Examples:
+  scraper.exe test.html
+  scraper.exe https://example.com/documents
+  
+Features:
+  ✓ Accepts URLs or local HTML files
+  ✓ Finds all PDF links using regex pattern *.pdf
+  ✓ Shows list of PDFs found
+  ✓ Asks for confirmation before each download
+  ✓ Downloads to current directory
+  ✓ Shows file size after download
+  ✓ Handles HTTP errors gracefully
+</pre>
+
+<h2>Notes:</h2>
+<ul>
+    <li>The scraper looks for links in format: &lt;a href="...pdf"&gt;</li>
+    <li>Both relative and absolute URLs are supported</li>
+    <li>Some websites may block automated requests (403 Forbidden)</li>
+    <li>Downloaded files are saved in the current directory</li>
+</ul>
+
+</body>
+</html>

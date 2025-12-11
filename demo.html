@@ -1,0 +1,50 @@
+<html>
+<head><title>PDF Library Demo</title></head>
+<body style="font-family: Arial; margin: 20px;">
+
+<h1>📚 Sample PDF Library</h1>
+
+<h2>Available Documents:</h2>
+<ul>
+    <li><a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf">Sample Test Document</a></li>
+    <li><a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/sample.pdf">Sample Reference</a></li>
+</ul>
+
+<h2>Test Results:</h2>
+<p>Use the scraper like this:</p>
+<pre>
+cd c:\dev\scrap\build
+.\scraper.exe ..\demo.html
+</pre>
+
+<h2>Website Testing Notes:</h2>
+<table border="1" style="margin-top: 20px;">
+<tr>
+  <th>Website</th>
+  <th>Status</th>
+  <th>Reason</th>
+</tr>
+<tr>
+  <td>file-examples.com</td>
+  <td>❌ 403 Forbidden</td>
+  <td>Strong anti-bot protection</td>
+</tr>
+<tr>
+  <td>scribd.com</td>
+  <td>✓ Accessible</td>
+  <td>No direct PDF links (uses JavaScript streaming)</td>
+</tr>
+<tr>
+  <td>w3.org</td>
+  <td>✓ Works Great</td>
+  <td>Has actual PDF links available</td>
+</tr>
+<tr>
+  <td>Local .html files</td>
+  <td>✓ Works Great</td>
+  <td>No network restrictions</td>
+</tr>
+</table>
+
+</body>
+</html>
